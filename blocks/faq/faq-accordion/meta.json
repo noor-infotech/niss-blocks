@@ -1,0 +1,6 @@
+{
+  "id": "faq-accordion",
+  "title": "FAQ Accordion",
+  "category": "FAQ",
+  "description": "Five-question accordion using native details/summary, no JavaScript."
+}
