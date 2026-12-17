@@ -8,5 +8,35 @@
     "react": "blocks/hero/modern-saas/react.tsx",
     "title": "Modern SaaS Hero",
     "uid": 1
+  },
+  {
+    "category": "Features",
+    "html": "blocks/features/features-grid/html.html",
+    "id": "features-grid",
+    "preview": "blocks/features/features-grid/preview.webp",
+    "prompt": "blocks/features/features-grid/prompt.md",
+    "react": "blocks/features/features-grid/react.tsx",
+    "title": "Features Grid",
+    "uid": 2
+  },
+  {
+    "category": "Pricing",
+    "html": "blocks/pricing/simple-pricing/html.html",
+    "id": "simple-pricing",
+    "preview": "blocks/pricing/simple-pricing/preview.webp",
+    "prompt": "blocks/pricing/simple-pricing/prompt.md",
+    "react": "blocks/pricing/simple-pricing/react.tsx",
+    "title": "Simple Pricing",
+    "uid": 3
+  },
+  {
+    "category": "FAQ",
+    "html": "blocks/faq/faq-accordion/html.html",
+    "id": "faq-accordion",
+    "preview": "blocks/faq/faq-accordion/preview.webp",
+    "prompt": "blocks/faq/faq-accordion/prompt.md",
+    "react": "blocks/faq/faq-accordion/react.tsx",
+    "title": "FAQ Accordion",
+    "uid": 4
   }
 ]
