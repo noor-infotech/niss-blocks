@@ -6,19 +6,26 @@ Browse the blocks, preview them, and copy the code you need. No build step, no s
 
 > **Live demo:** https://noor-infotech.github.io/niss-blocks/
 >
-> **Status, 9 December 2026:** 1 hero block is available today. A second hero block exists in the repository (`blocks/hero/1/`, a light animated hero, HTML only) but is not listed in the catalogue yet, because its React and prompt files do not exist. The other categories listed below are planned, not yet built — see [Roadmap](#roadmap).
+> **Status, 17 December 2026:** 8 blocks are available — 2 heroes, features,
+> pricing, FAQ, CTA, footer and testimonials. Every block ships with HTML,
+> React, an AI prompt and a real preview image.
 
 ## Available blocks
 
 | Block | Category | HTML | React | AI prompt |
 |---|---|---|---|---|
 | Modern SaaS Hero — dark navy hero with badge, headline and two CTAs | Hero | Yes | Yes | Yes |
+| Light Animated Hero — light cream hero with animated gradient blobs and stats row | Hero | Yes | Yes | Yes |
+| Features Grid — six feature cards with icons in a responsive grid | Features | Yes | Yes | Yes |
+| Simple Pricing — three pricing tiers with a highlighted middle plan | Pricing | Yes | Yes | Yes |
+| FAQ Accordion — five questions, native details/summary, no JavaScript | FAQ | Yes | Yes | Yes |
+| CTA Banner — dark navy call-to-action with headline and two buttons | CTA | Yes | Yes | Yes |
+| Simple Footer — light four-column footer with brand and link columns | Footer | Yes | Yes | Yes |
+| Testimonials Grid — three quote cards with star ratings | Testimonials | Yes | Yes | Yes |
 
-The Modern SaaS Hero preview image (`blocks/hero/modern-saas/preview.webp`) is currently a 1-byte placeholder file, so the site shows a text placeholder for it. A real screenshot is on the roadmap.
-
-![Light Animated Hero preview](blocks/hero/1/preview.webp)
-
-The image above is the light animated hero in `blocks/hero/1/`, which is not yet in the catalogue.
+All blocks use inline styles and the system font stack, so they drop into any
+page with no build step. The Light Animated Hero additionally loads the Plus
+Jakarta Sans font and GSAP for its entrance animations.
 
 ## Features
 
@@ -59,16 +66,9 @@ Then add one entry to `data/blocks.json`. Do not add an entry for a block whose 
 
 ## Roadmap
 
-Planned categories, in order:
-
-1. Features Grid
-2. Simple Pricing
-3. FAQ Accordion
-4. CTA Banner
-5. Simple Footer
-6. Testimonials Grid
-
-These were listed in an earlier version of `blocks.json` before their files existed. They were removed from the catalogue on 9 December 2026 so the site only shows blocks that actually work. They will be added back one at a time, with files, as they are built.
+The first set of categories is complete (17 December 2026): Hero, Features,
+Pricing, FAQ, CTA, Footer and Testimonials. Next ideas, in no promised order:
+more hero variants, a navbar/header block, logo cloud, and a contact section.
 
 No dates are promised. Progress is tracked in GitHub Issues.
 
@@ -82,9 +82,15 @@ niss-blocks/
 ├── data/blocks.json
 ├── docs/block-spec.md
 ├── blocks/
-│   └── hero/
-│       ├── modern-saas/     # Modern SaaS Hero (HTML + React + prompt)
-│       └── 1/               # Light Animated Hero (HTML only for now)
+│   ├── hero/
+│   │   ├── modern-saas/     # Modern SaaS Hero
+│   │   └── 1/               # Light Animated Hero
+│   ├── features/features-grid/
+│   ├── pricing/simple-pricing/
+│   ├── faq/faq-accordion/
+│   ├── cta/cta-banner/
+│   ├── footer/simple-footer/
+│   └── testimonials/testimonials-grid/
 ├── README.md
 ├── LICENSE
 ├── CONTRIBUTING.md
