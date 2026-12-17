@@ -6,8 +6,8 @@ Browse the blocks, preview them, and copy the code you need. No build step, no s
 
 > **Live demo:** https://noor-infotech.github.io/niss-blocks/
 >
-> **Status, 17 December 2026:** 8 blocks are available — 2 heroes, features,
-> pricing, FAQ, CTA, footer and testimonials. Every block ships with HTML,
+> **Status, 17 December 2026:** 10 blocks are available — 2 heroes, features,
+> pricing, FAQ, CTA, footer, testimonials and 2 animation blocks. Every block ships with HTML,
 > React, an AI prompt and a real preview image.
 
 ## Available blocks
@@ -22,10 +22,14 @@ Browse the blocks, preview them, and copy the code you need. No build step, no s
 | CTA Banner — dark navy call-to-action with headline and two buttons | CTA | Yes | Yes | Yes |
 | Simple Footer — light four-column footer with brand and link columns | Footer | Yes | Yes | Yes |
 | Testimonials Grid — three quote cards with star ratings | Testimonials | Yes | Yes | Yes |
+| Card Shuffle Animation — nine cards stack and spread with a springy stagger | Animation | Yes | Yes | Yes |
+| Glass Card Shuffle — draggable testimonial cards scattered on a stage | Animation | Yes | Yes | Yes |
 
 All blocks use inline styles and the system font stack, so they drop into any
 page with no build step. The Light Animated Hero additionally loads the Plus
-Jakarta Sans font and GSAP for its entrance animations.
+Jakarta Sans font and GSAP for its entrance animations. The two animation
+blocks were originally contributed by [@Faizee-Asad](https://github.com/Faizee-Asad)
+(PR #2) and completed to the block spec by the maintainers.
 
 ## Features
 
@@ -67,7 +71,7 @@ Then add one entry to `data/blocks.json`. Do not add an entry for a block whose 
 ## Roadmap
 
 The first set of categories is complete (17 December 2026): Hero, Features,
-Pricing, FAQ, CTA, Footer and Testimonials. Next ideas, in no promised order:
+Pricing, FAQ, CTA, Footer, Testimonials and Animation. Next ideas, in no promised order:
 more hero variants, a navbar/header block, logo cloud, and a contact section.
 
 No dates are promised. Progress is tracked in GitHub Issues.
@@ -90,7 +94,10 @@ niss-blocks/
 │   ├── faq/faq-accordion/
 │   ├── cta/cta-banner/
 │   ├── footer/simple-footer/
-│   └── testimonials/testimonials-grid/
+│   ├── testimonials/testimonials-grid/
+│   └── animation/
+│       ├── card-shuffle/       # by @Faizee-Asad (PR #2)
+│       └── glass-card-shuffle/ # by @Faizee-Asad (PR #2)
 ├── README.md
 ├── LICENSE
 ├── CONTRIBUTING.md
@@ -117,3 +124,5 @@ MIT License. See [LICENSE](LICENSE).
 - Email: info@noorinfotech.co.in
 
 NISS Blocks is maintained by Noor Infotech & Software Solutions, Malegaon, Maharashtra, India.
+
+Contributors: [@Faizee-Asad](https://github.com/Faizee-Asad) (animation blocks, PR #2).
