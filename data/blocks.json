@@ -78,5 +78,25 @@
     "react": "blocks/hero/1/react.tsx",
     "title": "Light Animated Hero",
     "uid": 8
+  },
+  {
+    "category": "Animation",
+    "html": "blocks/animation/card-shuffle/html.html",
+    "id": "card-shuffle",
+    "preview": "blocks/animation/card-shuffle/preview.webp",
+    "prompt": "blocks/animation/card-shuffle/prompt.md",
+    "react": "blocks/animation/card-shuffle/react.tsx",
+    "title": "Card Shuffle Animation",
+    "uid": 9
+  },
+  {
+    "category": "Animation",
+    "html": "blocks/animation/glass-card-shuffle/html.html",
+    "id": "glass-card-shuffle",
+    "preview": "blocks/animation/glass-card-shuffle/preview.webp",
+    "prompt": "blocks/animation/glass-card-shuffle/prompt.md",
+    "react": "blocks/animation/glass-card-shuffle/react.tsx",
+    "title": "Glass Card Shuffle",
+    "uid": 10
   }
 ]
