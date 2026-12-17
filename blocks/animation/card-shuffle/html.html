@@ -1,0 +1,46 @@
+<!-- Card Shuffle Animation — original contribution by @Faizee-Asad (PR #2), adapted as a section block -->
+<section class="niss-shuffle" style="background:#0f172a;padding:80px 20px;font-family:-apple-system,sans-serif">
+  <style>
+    .niss-shuffle-stage{position:relative;max-width:1170px;height:652px;margin:0 auto;list-style:none;padding:0}
+    .niss-shuffle-card{position:absolute;right:0;bottom:0;width:19%;aspect-ratio:222/311;border-radius:12px;
+      display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;color:#334155;
+      transition:all 1s cubic-bezier(0.68,-0.55,.265,1.55)}
+    .niss-shuffle-card.niss-ani0{right:81%;bottom:50%} .niss-shuffle-card.niss-ani1{right:60.75%;bottom:50%}
+    .niss-shuffle-card.niss-ani2{right:40.5%;bottom:50%} .niss-shuffle-card.niss-ani3{right:20.25%;bottom:50%}
+    .niss-shuffle-card.niss-ani4{right:0;bottom:50%} .niss-shuffle-card.niss-ani5{right:81%;bottom:0}
+    .niss-shuffle-card.niss-ani6{right:60.75%;bottom:0} .niss-shuffle-card.niss-ani7{right:40.5%;bottom:0}
+    .niss-shuffle-card.niss-ani8{right:20.25%;bottom:0}
+    @media (max-width:720px){.niss-shuffle-stage{height:420px}}
+  </style>
+  <div style="text-align:center;max-width:640px;margin:0 auto 20px">
+    <span style="background:#1e3a8a;color:#93c5fd;padding:4px 14px;border-radius:999px;font-size:13px;font-weight:600">Animation</span>
+    <h2 style="font-size:36px;font-weight:800;color:#fff;margin:18px 0 12px;letter-spacing:-.5px">Card Shuffle Animation</h2>
+    <p style="font-size:17px;color:#94a3b8;line-height:1.7;margin:0">Nine cards stack and spread with a springy stagger. Press a button to play.</p>
+  </div>
+  <ul class="niss-shuffle-stage">
+      <li class="niss-shuffle-card" style="background:#dbeafe">1</li>
+      <li class="niss-shuffle-card" style="background:#e0e7ff">2</li>
+      <li class="niss-shuffle-card" style="background:#cffafe">3</li>
+      <li class="niss-shuffle-card" style="background:#d1fae5">4</li>
+      <li class="niss-shuffle-card" style="background:#fef3c7">5</li>
+      <li class="niss-shuffle-card" style="background:#fce7f3">6</li>
+      <li class="niss-shuffle-card" style="background:#ede9fe">7</li>
+      <li class="niss-shuffle-card" style="background:#ffedd5">8</li>
+      <li class="niss-shuffle-card" style="background:#e2e8f0">9</li>
+  </ul>
+  <div style="display:flex;gap:12px;justify-content:center;margin-top:28px">
+    <button class="niss-shuffle-stack" style="background:#3b82f6;color:#fff;border:none;padding:12px 28px;border-radius:10px;font-size:15px;font-weight:700;cursor:pointer">Stack</button>
+    <button class="niss-shuffle-spread" style="background:transparent;color:#94a3b8;border:1px solid #334155;padding:12px 28px;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer">Spread</button>
+  </div>
+  <script>
+    (function () {
+      var cards = document.querySelectorAll(".niss-shuffle-card");
+      document.querySelector(".niss-shuffle-stack").addEventListener("click", function () {
+        cards.forEach(function (card, i) { setTimeout(function () { card.classList.remove("niss-ani" + i); }, i * 150); });
+      });
+      document.querySelector(".niss-shuffle-spread").addEventListener("click", function () {
+        cards.forEach(function (card, i) { setTimeout(function () { card.classList.add("niss-ani" + i); }, i * 150); });
+      });
+    })();
+  </script>
+</section>
