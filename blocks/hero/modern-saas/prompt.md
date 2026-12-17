@@ -9,4 +9,4 @@ Create a dark SaaS hero section with the following:
   - Secondary: ghost/outline with slate border, "View on GitHub →"
 - Small trust line below buttons: "No credit card required · Free forever plan"
 - Fully centered layout, mobile responsive
-- Use Tailwind CSS classes
+- Use inline styles (no CSS framework or build step required)
