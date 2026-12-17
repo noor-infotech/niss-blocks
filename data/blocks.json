@@ -38,5 +38,45 @@
     "react": "blocks/faq/faq-accordion/react.tsx",
     "title": "FAQ Accordion",
     "uid": 4
+  },
+  {
+    "category": "CTA",
+    "html": "blocks/cta/cta-banner/html.html",
+    "id": "cta-banner",
+    "preview": "blocks/cta/cta-banner/preview.webp",
+    "prompt": "blocks/cta/cta-banner/prompt.md",
+    "react": "blocks/cta/cta-banner/react.tsx",
+    "title": "CTA Banner",
+    "uid": 5
+  },
+  {
+    "category": "Footer",
+    "html": "blocks/footer/simple-footer/html.html",
+    "id": "simple-footer",
+    "preview": "blocks/footer/simple-footer/preview.webp",
+    "prompt": "blocks/footer/simple-footer/prompt.md",
+    "react": "blocks/footer/simple-footer/react.tsx",
+    "title": "Simple Footer",
+    "uid": 6
+  },
+  {
+    "category": "Testimonials",
+    "html": "blocks/testimonials/testimonials-grid/html.html",
+    "id": "testimonials-grid",
+    "preview": "blocks/testimonials/testimonials-grid/preview.webp",
+    "prompt": "blocks/testimonials/testimonials-grid/prompt.md",
+    "react": "blocks/testimonials/testimonials-grid/react.tsx",
+    "title": "Testimonials Grid",
+    "uid": 7
+  },
+  {
+    "category": "Hero",
+    "html": "blocks/hero/1/html.html",
+    "id": "light-animated-hero",
+    "preview": "blocks/hero/1/preview.webp",
+    "prompt": "blocks/hero/1/prompt.md",
+    "react": "blocks/hero/1/react.tsx",
+    "title": "Light Animated Hero",
+    "uid": 8
   }
 ]
